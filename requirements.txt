@@ -1,0 +1,44 @@
+# Core
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+websockets==14.1
+python-dotenv==1.0.1
+pydantic==2.10.4
+
+# LangGraph & LangChain
+langgraph==0.2.60
+langchain==0.3.13
+langchain-community==0.3.13
+langchain-core==0.3.28
+
+# Ollama
+ollama==0.4.4
+
+# Browser Automation
+playwright==1.49.1
+
+# Screen Capture & OCR
+mss==9.0.2
+Pillow==11.1.0
+pytesseract==0.3.13
+
+# Image Generation (lightweight)
+diffusers==0.31.0
+transformers==4.47.1
+accelerate==1.2.1
+torch==2.6.0
+
+# Voice
+pyttsx3==2.98
+vosk==0.3.45
+sounddevice==0.5.1
+scipy==1.14.1
+
+# Utilities
+structlog==24.4.0
+aiofiles==24.1.0
+httpx==0.28.1
+
+# Testing
+pytest==8.3.4
+pytest-asyncio==0.25.0
